@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+log/*.log
+log/*.json
+.venv/
+venv/
+anexos_contratacoes/
